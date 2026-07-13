@@ -1,0 +1,24 @@
+# Entornos de desarrollo e IDEs
+.vscode/
+.metals/
+.scala-build/
+.bloop/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Scala / Java
+target/
+*.class
+*.jar
+!gym-rutina-generator.jar
+
+# Frontend (Node.js / React)
+node_modules/
+dist/
+build/
+.DS_Store
